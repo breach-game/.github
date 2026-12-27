@@ -7,7 +7,7 @@
 
 # breach-game/.github
 
-Files shared across the [breach-game](https://github.com/breach-game) organization. [BREACH](https://breach-game.github.io/breach/) is a cybersecurity thriller that runs in your browser.
+Files shared across the [breach-game](https://github.com/breach-game) organization. [BREACH](https://breach.insertnocoin.eu/) is a cybersecurity thriller that runs in your browser.
 
 | Path | Role |
 | --- | --- |

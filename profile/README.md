@@ -8,7 +8,7 @@
 <p align="center"><b>A cybersecurity thriller in your browser. Attack, understand, then defend.</b></p>
 
 <p align="center">
-  <a href="https://breach-game.github.io/breach/"><b>▶ Play now</b></a> ·
+  <a href="https://breach.insertnocoin.eu/"><b>▶ Play now</b></a> ·
   <a href="https://github.com/breach-game/packs/blob/main/CONTRIBUTING.md">Write a mission</a> ·
   <a href="https://github.com/breach-game/docs">Design docs</a> ·
   <a href="https://github.com/breach-game/breach/blob/main/CONTRIBUTING.md">Contribute</a>
